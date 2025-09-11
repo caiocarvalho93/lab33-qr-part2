@@ -1,23 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>QR Code Component | Frontend Mentor</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Code Blog PreviewCard – Bootstrap</title>
+  <!-- bootsrap link goes here / works with google fonts-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <!-- not using tailwinf anylonger , but it used to convert css here -->
+  <style> body { font-family: 'Fira Sans', sans-serif; } </style>
 </head>
+<!-- for me to remember that min-vh-100 is the body height on web browser, same lv or at least as tall as the browser window / body control location like zombie game-->
+<body class="bg-light d-flex justify-content-center align-items-center min-vh-100">
 
-<body>
-  <main class="container">
-    
-    <div class="card">
-      <img src="./images/image-qr-code.png" alt="QR code to USA's bank" class="qr-img">
-      <h1>Scan OVER HERE FOR $10000 FREE GIVEAWWAY</h1>
-      <p>Scan the QR code to visit USA.gov free giveway - irs is shutting down!</p>
+
+
+<div class="card text-center shadow-lg border-0" style="max-width: 22rem;">
+    <img src="images/image-qr-code.png" class="card-img-top rounded-3 p-3" alt="QR code to Frontend Mentor" />
+    <div class="card-body">
+      <h5 class="card-title fw-bold text-dark">
+        Improve your front-end skills by building projects
+      </h5>
+      <p class="card-text text-secondary">
+        Scan the QR code to visit Frontend Mentor and take your coding skills to the next level.
+      </p>
     </div>
+  </div>
 
-  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-
 </html>
